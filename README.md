@@ -32,8 +32,5 @@ An assistive AI system that identifies real-time objects from the user’s surro
 - Requires a working camera and audio output for TTS.
 - Model is pretrained on COCO dataset (80 classes).
 
-## Demo
-Add demo screenshots or a short demo video in docs/ or demo_images/.
-
 ## License
 MIT License — see LICENSE file.
